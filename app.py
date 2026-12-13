@@ -4,7 +4,7 @@ app = Flask(__name__)
 
 @app.route("/")
 def home():
-    return "PR Evaluation Application is Running!"
+    return "Hello! Application is running from feature branch."
 
 @app.route("/health")
 def health():
