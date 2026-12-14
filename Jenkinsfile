@@ -27,7 +27,7 @@ pipeline {
 
     post {
         always {
-            archiveArtifacts artifacts: 'evaluation-scripts/evaluation_report.txt',
+           archiveArtifacts artifacts: 'evaluation_report.txt',
                              allowEmptyArchive: true
         }
     }
