@@ -20,7 +20,7 @@ pipeline {
 
         stage('Run Evaluation') {
             steps {
-                bat 'python evaluation-scripts/evaluate.py .'
+               bat '"C:\\Users\\91898\\AppData\\Local\\Programs\\Python\\Python314\\python.exe" evaluation-scripts/evaluate.py .'
             }
         }
     }
