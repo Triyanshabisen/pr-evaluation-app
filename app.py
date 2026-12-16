@@ -4,8 +4,8 @@ app = Flask(__name__)
 
 @app.route("/")
 def home():
-    return "Hello! Application is running from feature branch."
-
+   return "Hello! Application is running from feature branch."
+   
 @app.route("/health")
 def health():
     return jsonify({"status": "healthy"})
